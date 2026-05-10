@@ -76,18 +76,18 @@ This project implements production-grade security measures:
 
 ### Prerequisites
 
-- [Python 3.10+](https://python.org)
-- [Node.js 18+](https://nodejs.org)
-- [Ollama](https://ollama.com/download)
+1. **Python 3.10+** — Download from [python.org](https://python.org). During installation, check "Add Python to PATH".
+2. **Node.js 18+** — Download from [nodejs.org](https://nodejs.org). Install the LTS version.
+3. **Ollama** — Download from [ollama.com/download](https://ollama.com/download). Install it and launch the application once so it runs in the background. You should see the Ollama icon in your system tray.
 
-### Setup (One Command)
+### Setup
 
 ```bash
 # 1. Clone the repo
 git clone https://github.com/rammzi/tenant-rag.git
 cd tenant-rag
 
-# 2. Pull the AI model
+# 2. Pull the AI model (requires Ollama running in the background)
 ollama pull llama3.2:1b
 
 # 3. Install all dependencies and build vector database
@@ -96,6 +96,8 @@ npm run setup
 # 4. Start the application
 npm start
 ```
+
+> **Note**: Step 2 downloads a 1.3GB language model. This only happens once. Make sure Ollama is installed and running before executing the pull command. If `ollama` is not recognized in your terminal, restart your terminal after installing Ollama or launch the Ollama app from your Start Menu first.
 
 The app launches both the FastAPI backend (port 8000) and React frontend (port 3000) in a single terminal. Open `http://localhost:3000` to start asking questions.
 
