@@ -1,0 +1,18 @@
+{
+  "name": "tenant-rag",
+  "version": "1.0.0",
+  "description": "AI-powered Dubai rental law assistant",
+  "scripts": {
+    "setup": "cd backend && python -m venv venv && venv\\Scripts\\pip install -r requirements.txt && venv\\Scripts\\python vector_store.py && cd ../frontend && npm install",
+    "backend": "cd backend && venv\\Scripts\\uvicorn main:app --port 8000",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently --names \"API,UI\" --prefix-colors \"green,blue\" \"npm run backend\" \"npm run frontend\"",
+    "start": "npm run dev"
+  },
+  "keywords": ["rag", "langchain", "ollama", "dubai", "rental-law"],
+  "author": "Saad Mueen",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
