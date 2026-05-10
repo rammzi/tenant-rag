@@ -1,4 +1,4 @@
-# ⚖️ TenantRAG — Dubai Rental Law AI Assistant
+# TenantRAG — Dubai Rental Law AI Assistant
 
 An AI-powered legal assistant that answers questions about Dubai tenancy law using Retrieval-Augmented Generation (RAG). Built with LangChain, ChromaDB, Ollama, FastAPI, and React. Runs entirely on local infrastructure with zero cloud dependency.
 
@@ -6,13 +6,13 @@ An AI-powered legal assistant that answers questions about Dubai tenancy law usi
 
 ---
 
-## 🔍 Problem
+## Problem
 
 Tenants in Dubai frequently face disputes over rent increases, eviction notices, security deposits, and maintenance obligations. Most tenants don't read the legal documents governing their rights, and legal consultations are expensive. TenantRAG makes UAE rental law accessible by allowing anyone to ask questions in plain English and receive grounded, cited answers from the actual legislation.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────┐     ┌──────────────┐     ┌─────────────┐
@@ -43,7 +43,7 @@ Tenants in Dubai frequently face disputes over rent increases, eviction notices,
 
 ---
 
-## 📄 Legal Documents Indexed
+## Legal Documents Indexed
 
 | Document | Description | Pages |
 |----------|-------------|-------|
@@ -56,7 +56,7 @@ Tenants in Dubai frequently face disputes over rent increases, eviction notices,
 
 ---
 
-## 🛡️ Security
+## Security
 
 This project implements production-grade security measures:
 
@@ -72,7 +72,7 @@ This project implements production-grade security measures:
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -101,7 +101,7 @@ The app launches both the FastAPI backend (port 8000) and React frontend (port 3
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
@@ -116,7 +116,7 @@ The app launches both the FastAPI backend (port 8000) and React frontend (port 3
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 tenant-rag/
@@ -142,7 +142,7 @@ tenant-rag/
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### `GET /`
 Health check endpoint.
@@ -189,7 +189,7 @@ Upload a new PDF document to expand the knowledge base.
 
 ---
 
-## 📱 Features
+## Features
 
 - **Chat Interface**: Clean, responsive chat UI that works on desktop and mobile
 - **Chat History**: Sidebar with conversation history, create new chats, delete old ones
@@ -202,7 +202,7 @@ Upload a new PDF document to expand the knowledge base.
 
 ---
 
-## 🧪 Example Queries
+## Example Queries
 
 | Question | Coverage |
 |----------|----------|
@@ -215,7 +215,7 @@ Upload a new PDF document to expand the knowledge base.
 
 ---
 
-## 🛠️ Development
+## Development
 
 ### Run Backend Only
 ```bash
@@ -236,7 +236,7 @@ With the backend running, visit `http://localhost:8000/docs` for the interactive
 
 ---
 
-## 📝 Environment Variables
+## Environment Variables
 
 Create `backend/.env`:
 
@@ -252,7 +252,7 @@ ENV=development
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/new-feature`)
@@ -262,19 +262,19 @@ ENV=development
 
 ---
 
-## 📜 License
+## License
 
 MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 TenantRAG provides general legal information based on UAE rental laws. This is **not legal advice**. For specific legal matters, please consult a qualified legal professional licensed to practice in the UAE.
 
 ---
 
-## 👤 Author
+## Author
 
 **Saad Mueen**
 - LinkedIn: [linkedin.com/in/saadmueen](https://linkedin.com/in/saadmueen)
